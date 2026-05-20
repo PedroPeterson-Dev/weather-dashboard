@@ -56,3 +56,14 @@ p {
 .hidden {
   display: none;
 }
+
+footer {
+  margin-top: 24px;
+  font-size: 0.8rem;
+  color: #475569;
+}
+
+footer span {
+  color: #7dd3fc;
+  font-weight: 600;
+}
